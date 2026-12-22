@@ -48,7 +48,8 @@ gradle --no-daemon assembleRelease
 نسخة معدّلة وأندرويد يقبلها كتحديث شرعي لنفس التطبيق. الريبو public، فرفعه معناه تسليم القدرة دي لأي حد.
 
 مكان المفتاح دلوقتي:
-- Google Drive بتاع صاحب التطبيق، فولدر خاص غير مشترك اسمه `MA Code - signing keys`، والملف جواه `fawri.jks`.
+- Google Drive بتاع صاحب التطبيق، فولدر خاص غير مشترك اسمه `MA Code - signing keys`، والملف جواه `fawri.jks`
+  (https://drive.google.com/file/d/1kUWw14JlwcZ3F3RS3nHIbf7HR-fY1RL2/view).
 - كلمة السر في خزنة Instinct، عنصر اسمه `MA Code fawri keystore` (login). مش مكتوبة في أي ملف هنا.
 
 البناء بيقرأ إعدادات التوقيع من `keystore.properties` في جذر المشروع (مش مرفوع):
@@ -64,6 +65,9 @@ keyPassword=...
 المفتاح عشان يتركب كتحديث فوق النسخ الموجودة.
 
 alias: `fawri` · RSA 2048 · SHA-256 للشهادة: `73cc27ab9c574602521e163e4552ae830c47df0c507febfb877cb8eba1708ea`
+
+كلمة السر اتغيرت (rotation) يوم 2026-12-23 بعد ما اتكشفت في كوميت قديم؛ المفتاح نفسه ما اتغيرش،
+فأي نسخة جديدة بتتركب كتحديث عادي فوق 1.5.
 
 ## سجل النسخ (ملخص)
 
